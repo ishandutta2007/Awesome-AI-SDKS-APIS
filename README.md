@@ -136,6 +136,9 @@ Curated list of the top open-source AI SDKs, gateways, local runtimes, and agent
 24. **[Cohere Python SDK](https://github.com/cohere-ai/cohere-python)** [![Stars](https://img.shields.io/github/stars/cohere-ai/cohere-python?style=social&color=white)](https://github.com/cohere-ai/cohere-python/stargazers)  
     **Official Python SDK for the Cohere Platform** (MIT). High-level bindings for Command R/R+, Embed v3, and the industry-standard Cohere Rerank API.
 
+25. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    **MIT-licensed self-hosted AI API gateway and token relay** (MIT). Written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🛠️ Recommended Architecture Combinations
